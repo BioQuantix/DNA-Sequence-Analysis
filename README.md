@@ -1,12 +1,12 @@
 # DNA-Sequence-Analysis
 Python-based DNA sequence analysis tool for nucleotide counting, GC content calculation and reverse complement generation.
-# 🧬 DNA Sequence Analysis Using Python
+#  DNA Sequence Analysis Using Python
 
-## 📌 Project Overview
+##  Project Overview
 This project analyzes DNA sequences using Python and
 visualizes nucleotide distribution using Matplotlib.
 
-## 🎯 Project Objectives
+##  Project Objectives
 - Calculate DNA sequence length
 - Count A, T, G and C nucleotides
 - Calculate GC content
@@ -14,16 +14,16 @@ visualizes nucleotide distribution using Matplotlib.
 - Generate reverse complementary sequences
 - Visualize nucleotide distribution
 
-## 🛠️ Technologies Used
+##  Technologies Used
 - Python
 - Matplotlib
 - GitHub
 - Python IDLE
 
-## 🧪 Input DNA Sequence
+##  Input DNA Sequence
 ATGCGTACGTAGCTAGCT
 
-## 📊 Results
+##  Results
 
 | Parameter | Result |
 |-----------|--------|
@@ -34,16 +34,16 @@ ATGCGTACGTAGCTAGCT
 | Cytosine (C) | 4 |
 | GC Content | 50% |
 
-## 📈 Nucleotide Distribution
+##  Nucleotide Distribution
 
 ![DNA Nucleotide Distribution](nucleotide_distribution.png)
 
-## 📂 Project Files
+##  Project Files
 - dna_analysis.py
 - nucleotide_distribution.png
 - README.md
 
-## ▶️ How to Run
+##  How to Run
 
 Install Matplotlib:
 
@@ -53,18 +53,18 @@ Run the Python script:
 
 python dna_analysis.py
 
-## 🔬 Biological Significance
+##  Biological Significance
 GC content and nucleotide distribution are useful
 for understanding DNA composition and sequence
 characteristics.
 
-## 🚀 Future Improvements
+##  Future Improvements
 - User-defined DNA sequence input
 - FASTA file analysis
 - DNA to RNA transcription
 - Protein translation
 
-## 👩‍💻 Author
+##  Author
 BioQuantix
 
 MSc Bioinformatics and Computational Biology
